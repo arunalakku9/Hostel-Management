@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@angular/cli": "^20.3.10",
+    "g": "^2.0.1"
+  }
+}
